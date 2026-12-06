@@ -44,3 +44,11 @@ jobs:
           if grep -E '^app/morphe/patches/youtube/(layout/(sponsorblock/SponsorBlockPatchKt|returnyoutubedislike/ReturnYouTubeDislikePatchKt)|video/voiceovertranslation/VoiceOverTranslationPatchKt)' "$RUNNER_TEMP/bundle-files.txt"; then
             exit 1
           fi
+      - name: Retain build output
+        if: github.event_name == 'push'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: release-input
+          path: patches/build/libs/*.mpp
+          if-no-files-found: error
+          retention-days: 7
