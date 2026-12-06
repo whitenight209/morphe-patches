@@ -1,0 +1,3 @@
+[submodule "vendor/morphe-patcher"]
+	path = vendor/morphe-patcher
+	url = https://github.com/whitenight209/morphe-patcher.git
