@@ -45,6 +45,14 @@ java {
 }
 
 kotlin {
+    sourceSets.named("main") {
+        kotlin.exclude(
+            "app/morphe/patches/youtube/layout/sponsorblock/SponsorBlockPatch.kt",
+            "app/morphe/patches/youtube/layout/returnyoutubedislike/ReturnYouTubeDislikePatch.kt",
+            "app/morphe/patches/youtube/video/voiceovertranslation/VoiceOverTranslationPatch.kt",
+        )
+    }
+
     compilerOptions {
         jvmTarget.set(JvmTarget.JVM_17)
     }

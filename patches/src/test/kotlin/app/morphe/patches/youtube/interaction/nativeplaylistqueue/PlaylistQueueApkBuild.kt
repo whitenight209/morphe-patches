@@ -32,7 +32,6 @@ import app.morphe.patches.youtube.layout.originaltitles.restoreOriginalTitlesPat
 import app.morphe.patches.youtube.layout.player.fullscreen.exitFullscreenPatch
 import app.morphe.patches.youtube.layout.player.fullscreen.openVideosFullscreenPatch
 import app.morphe.patches.youtube.layout.playlistautoplay.disablePlaylistAutoplayPatch
-import app.morphe.patches.youtube.layout.returnyoutubedislike.returnYouTubeDislikePatch
 import app.morphe.patches.youtube.layout.sharesheet.openSystemShareSheetPatch
 import app.morphe.patches.youtube.misc.backgroundplayback.backgroundPlaybackPatch
 import app.morphe.patches.youtube.misc.fix.videoactionbar.restoreOldVideoActionBarPatch
@@ -85,7 +84,7 @@ fun main(arguments: Array<String>) {
         saveToWatchLaterButtonPatch, downloadsPatch, openSystemShareSheetPatch(), loopVideoPatch,
         reloadVideoButtonPatch,
         disablePlaylistAutoplayPatch, hidePlayerOverlayButtonsPatch, hideVideoActionButtonsPatch,
-        restoreOriginalTitlesPatch, deArrowPatch, openChannelOfLiveAvatarPatch, returnYouTubeDislikePatch,
+        restoreOriginalTitlesPatch, deArrowPatch, openChannelOfLiveAvatarPatch,
         hideLayoutComponentsPatch, hideRelatedVideosPatch, exitFullscreenPatch, openVideosFullscreenPatch,
         mediaNotificationControlsPatchYouTube, backgroundPlaybackPatch,
         spoofVideoStreamsPatch, restoreOldVideoActionBarPatch,
